@@ -2,7 +2,7 @@
 
 
 ##Research
-Microcontroller
+Microcontroller /n
 Bluetooth
 IR Communication
 Trigger Detector
@@ -13,7 +13,7 @@ Amplifier
 Speaker
 Screen
 Muzzle Flash
-Battery
+Battery\n
 Power Regulator
 Power Switch
 Charging Board
