@@ -1,8 +1,9 @@
 #Project Set Up
 
-#Research
 
-#Individual Prototyping
+##Research
 
-#Integration
+##Individual Prototyping
+
+##Integration
 
