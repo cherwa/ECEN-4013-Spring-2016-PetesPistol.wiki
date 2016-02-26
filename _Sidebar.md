@@ -2,6 +2,10 @@
 
 
 ##Research
+Microcontroller
+Bluetooth
+IR Communication
+Trigger
 
 ##Individual Prototyping
 
