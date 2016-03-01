@@ -1,0 +1,9 @@
+Nothing to see here. Move along.
+
+<!-- Personal Notes for the site
+
+1. Table for the microcontroller
+2. Can't create Images for the pages
+3. Should Hardware and Software be on the same page?
+
+-->
