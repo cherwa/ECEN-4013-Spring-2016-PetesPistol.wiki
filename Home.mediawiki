@@ -18,7 +18,7 @@ Specifications:
 3. Magic Bullets
    a.	Each bullet fired must contain a randomized spell type.
    b.	The pistol user must be able to tell what type of spell they are firing.
-   c.	Note: The name “Magic Bullets” refers to the IR damage packets fired by the pistol. The IR damage packets do not            necessarily have to be accompanied by physical projectiles.
+   c.	Note: The name “Magic Bullets” refers to the IR damage packets fired by the pistol. The IR damage packets do not necessarily have to be accompanied by physical projectiles.
 4. Audio & Visual Feedback
    a. The pistol must provide audio feedback that indicates when:
       i. The pistol is fired
