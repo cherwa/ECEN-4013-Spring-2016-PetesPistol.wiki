@@ -4,7 +4,7 @@
 
 ##Research
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Microcontroller)
-* [Bluetooth]
+* [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Bluetooth)
 * [IR Communication]
 * [Trigger Detector]
 * [Reload Detector]
