@@ -5,20 +5,20 @@
 ##Research
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Microcontroller)
 * [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Bluetooth)
-* [IR Communication]
-* [Trigger Detector]
-* [Reload Detector]
-* [Cocking Detector]
-* [Audio Controller]
-* [Amplifier]
-* [Speaker]
-* [Screen]
-* [Muzzle Flash]
-* [Battery]
-* [Power Regulator]
-* [Power Switch]
-* [Charging Board]
-* [Bullet Management]
+* [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Communication)
+* [Trigger Detector]()
+* [Reload Detector]()
+* [Cocking Detector]()
+* [Audio Controller]()
+* [Amplifier]()
+* [Speaker]()
+* [Screen]()
+* [Muzzle Flash]()
+* [Battery]()
+* [Power Regulator]()
+* [Power Switch]()
+* [Charging Board]()
+* [Bullet Management]()
 
 ##Individual Prototyping
 
