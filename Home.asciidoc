@@ -3,6 +3,8 @@ The PBS Gun Team would like to welcome
 Pete’s Pistol Project :
 
 
+image::http://i.imgur.com/WQDCx8O.png[BD10]
+
 Specifications:
 
 1. Wireless Communication
