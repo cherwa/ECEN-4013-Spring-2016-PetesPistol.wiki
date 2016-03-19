@@ -21,5 +21,21 @@
 * [Bullet Management]()
 
 ##Individual Prototyping
+* [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Microcontroller)
+* [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bluetooth)
+* [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-IR-Communication)
+* [Trigger Detector]()
+* [Reload Detector]()
+* [Cocking Detector]()
+* [Audio Controller]()
+* [Amplifier]()
+* [Speaker]()
+* [Screen]()
+* [Muzzle Flash]()
+* [Battery]()
+* [Power Regulator]()
+* [Power Switch]()
+* [Charging Board]()
+* [Bullet Management]()
 
 ##Integration
