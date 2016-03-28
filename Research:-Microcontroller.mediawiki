@@ -41,10 +41,11 @@ II. Goals:
 III. Options:
 (Available in the next update)
 {| class="wikitable"
-|+Food complements
+|+III. Options:
 |-
-|Orange
-|Apple
+|Manufacturer
+|Atmel
+|Microchip
 |-
 |Bread
 |Pie
