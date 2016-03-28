@@ -110,6 +110,16 @@ The Atmel was chosen over the Microchip due to programming libraries available f
 V. ATMEL 1284 Pinout:
 [[File:example.jpg|link=http://serebii.net/anime/pokemon/251.gif|ATMELLayout]]
 
+VI. Main Control Loop:
+
+Requirements:
+
+     1. Must orchestrate operation of attached devices
+     2. Must fit on microcontroller’s on-board memory
+
+VII. Control Flowchart:
+
+
 References:
 
 1.	Microchip.com, "PIC24FJ64GB004 Family Data Sheet.", 2016. [Online].
