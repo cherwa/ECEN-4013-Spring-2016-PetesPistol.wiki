@@ -108,7 +108,7 @@ The Atmel was chosen over the Microchip due to programming libraries available f
 
 
 V. ATMEL 1284 Pinout:
-image::http://i.imgur.com/9JKsQna.jpg [ATMEL Layout]
+[[File:http://i.imgur.com/9JKsQna.jpg|ATMEL Layout]]
 
 References:
 
