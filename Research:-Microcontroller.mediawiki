@@ -52,7 +52,12 @@ III. Options:
 |PIC24FJ64GB002
 |-
 |Images
-|Ice crea
+|
+|
+|-
+|
+|
+|
 |}
 
 IV. Selection:
