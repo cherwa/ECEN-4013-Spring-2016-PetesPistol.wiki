@@ -8,7 +8,8 @@
 ##Research
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Microcontroller)
 * [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Bluetooth)
-* [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Communication)
+* [IR MOSFET](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Mosfet)
+* [IR Emitter](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Emitter)
 * [Trigger Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Trigger-Detector)
 * [Reload Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Relaod-Detector)
 * [Cocking Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Cocking-Detector)
