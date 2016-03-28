@@ -55,9 +55,37 @@ III. Options:
 |
 |
 |-
+|Max. Operating Frequency
 |
 |
+|Pin Count
 |
+|
+|Max I/O Pins
+|
+|
+|SPI
+|
+|
+|I2C
+|
+|
+|UART
+|
+|
+|Storage
+|
+|
+|Operating Voltage
+|
+|
+|Package
+|
+|
+|Price
+|
+|
+
 |}
 
 IV. Selection:
