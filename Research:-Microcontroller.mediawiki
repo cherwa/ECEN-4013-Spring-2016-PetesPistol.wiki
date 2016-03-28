@@ -41,17 +41,18 @@ II. Goals:
 III. Options:
 (Available in the next update)
 {| class="wikitable"
-|+III. Options:
+|+
 |-
 |Manufacturer
 |Atmel
 |Microchip
 |-
-|Bread
-|Pie
+|Model
+|ATmega1284
+|PIC24FJ64GB002
 |-
-|Butter
-|Ice cream 
+|Images
+|Ice crea
 |}
 
 IV. Selection:
