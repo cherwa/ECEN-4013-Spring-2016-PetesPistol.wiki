@@ -55,55 +55,60 @@ III. Options:
 | image::http://i.imgur.com/FcuXZ9t.jpg [Atmel Chip]
 | image::http://i.imgur.com/ffiNZMG.png [Microchip]
 |-
+|Architecture
+|8-Bit
+|16-bit
+|-
 |Max. Operating Frequency
-|
-|
+|20 MIPS @ 20 MHz
+|16 MIPS @ 32 MHz
 |-
 |Pin Count
-|
-|
+|44
+|28
 |-
 |Max I/O Pins
-|
-|
+|32
+|21
 |-
 |SPI
-|
-|
+|3
+|2
 |-
 |I2C
-|
-|
+|1
+|2
 |-
 |UART
-|
-|
+|2
+|2
 |-
 |Storage
-|
-|
+|128 kB
+|64 kB
 |-
 |Operating Voltage
-|
-|
+|1.8 - 5.5 V
+|2.0 - 3.6 V
 |-
 |Package
-|
-|
+|SPDIP
+|SPDIP
 |-
 |Price
-|
-|
+|$7.67
+|$3.64
 |-
 
 |}
 
 IV. Selection:
 
-The Microchip PIC24FJ64GB002 was chosen over the Atmel ATmega1284 because of its smaller footprint and lower operating voltage.
+The Atmel was chosen over the Microchip due to programming libraries available for use.
 
 
-●	PIC24FJ64GB002 Pinout:
+V. ATMEL 1284 Pinout:
+image::http://i.imgur.com/9JKsQna.jpg [ATMEL Layout]
 
 References:
 
