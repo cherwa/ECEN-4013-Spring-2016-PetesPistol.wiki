@@ -52,8 +52,8 @@ III. Options:
 |PIC24FJ64GB002
 |-
 |Images
-|
-|
+|image::http://i.imgur.com/FcuXZ9t.jpg[Atmel Chip] 
+|image::http://i.imgur.com/FcuXZ9t.jpg[Microchip] 
 |-
 |Max. Operating Frequency
 |
