@@ -4,9 +4,9 @@
 like to welcome 
 
 <Make this Bigger>
-Pete’s Pistol Project :
+##Pete’s Pistol Project##
 
-<Abstract of the Project>
+This wiki holds the records of the PBS Gun Team as they design a IR Pistol meant to work within the MAGE 2.0 server.
 
-![BD10](http://i.imgur.com/WQDCx8O.png[BD10])
+
 
