@@ -16,6 +16,8 @@ Option 2- SparkFun LiPo Charger Basic - Micro-USB
 Option 3- PowerBoost 500 Charger - Rechargeable 5V Lipo USB Boost @ 500mA
 
 
+
+
  Selection
     While all three have their benefits, the Sparkfun Power Cell is the best option. As it not only comes with over temperature protection, it also comes with a 5 Volt Voltage Regulator built onto to it for parts to use.
 
