@@ -2,8 +2,14 @@
 #Project Set Up
 
 ##The Story
+Background
 
 ## Product Info
+Project Specifications
+
+##Documentation
+Gantt Chart
+Previous Block Diagrams
 
 ##Research
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Microcontroller)
