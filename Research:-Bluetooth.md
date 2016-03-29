@@ -33,11 +33,11 @@ Bluetooth Hardware
 
 
 Bluetooth Control
-●	Best code protocol for BT 2.0 SPP
-●	Make pseudocode
-●	Clock frequency
-●	Interrupt threshold or naw
-○	i.e 2 seconds of disconnect
-○	Self reset capability
-●	Virtual construction of SPP
-●	Consolidation of data to communicate with MCU
+	* Best code protocol for BT 2.0 SPP
+* 	Make pseudocode
+* 	Clock frequency
+* 	Interrupt threshold or naw
+*         i.e 2 seconds of disconnect
+* 	Self reset capability
+*         Virtual construction of SPP
+* 	Consolidation of data to communicate with MCU
