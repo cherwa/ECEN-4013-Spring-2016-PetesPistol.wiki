@@ -1,0 +1,13 @@
+Hardware
+
+Requirements
+	Requirement 1: Send a signal that tells the system that the bullet chamber is out to initiate reload process.
+	Requirement 2: Keep the system from firing while the bullet chamber is open.
+
+Parts
+	Option 1: Series 59 Minature Metal Panel Pushbutton
+	Option 2: 3Pin NC / NO Momentary Limited Micro Switch
+	Option 3: Mini Microswitch -SPDT (Offset Lever, 2-Pack)
+
+Selection
+	After some thought and going over the two options, I have decided to got with option 3.  These switches are smaller than option 2 which is the same type of switch, they are cheaper than the other two options and they won’t break when I try to activate then when sliding the bullet chamber back into place.
