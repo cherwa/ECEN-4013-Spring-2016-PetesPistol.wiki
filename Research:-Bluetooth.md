@@ -1,3 +1,5 @@
+####Research done by Logan Sirbaugh
+
 Bluetooth Hardware
 * 	Models
 *	HC-05
