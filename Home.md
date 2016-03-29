@@ -1,4 +1,5 @@
 image::http://i.imgur.com/ffiNZMG.png[Logo] 
+![PBSLogo](http://i.imgur.com/ffiNZMG.png)
 like to welcome 
 
 Pete’s Pistol Project :
