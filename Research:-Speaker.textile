@@ -1,0 +1,9 @@
+Requirements
+	Requirement 1: Play sounds clear and loud with minimum power.
+
+Parts
+	Option 1: Kobitone Speaker, Part Number: 254-Ps610-RO
+	Option 2: Knowles 1115-3.5-SC-COBRA-WP Speaker
+
+Selection
+	After much thought and debate I found that the Knowles Speaker was the better option, its size makes it a good choice in order to fit it with our component box.  The speaker also has a lot of power to its sound giving us louder sound without needing to use much power.
