@@ -11,3 +11,7 @@ Parts
 
 Selection
 	My plan is to go with the flex Sensor, this will give me some leeway on where the button needs to be pressed on account of the knowledge of the trigger not needing to be pulled all the way back in order to shoot.
+
+Software
+	The software portion of the project should be fairly simple as it only requires the trigger detector to receive a signal from the cocking detector.  Wait for the player to pull the trigger.  Send the signal telling the system that the trigger is pulled thus resetting both the trigger and cocking detectors.  
+
