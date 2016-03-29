@@ -11,7 +11,15 @@ Here is the formula used to calculate the proper Amp hours needed for the compon
 
 C_T=((Current for device*2hrs))/(.8 Battery Cycles)
 
-	Here are the results of the calculations.
-mA	Bluetooth	IR	Screen-Logic	Screen-Driver	Muzzle Flash	Total
-Avg Current	50	70	2	2	18.5	
-Amp Hours	125	175	5	5	46.25	356.25
+Parts
+ Option 1- Polymer Lithium Ion Battery - 6Ah
+
+ Option 2- Polymer Lithium Ion Battery - 2000mAh
+ 
+ Option 3- Lithium Ion Battery Pack - 6600mAh
+ 
+
+Selection
+While all three could potentially power the device, I will recommend the 6000mAh battery. While it does greatly cover the estimation of the mAh use, this would cover for any other components, and will ensure the gun last for at least two hours.
+
+
