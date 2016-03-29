@@ -9,7 +9,7 @@
 ##[Project Specifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Project-Specifications)
 
 ##Documentation
-* [Gantt Chart]()
+* [Gantt Chart](ttps://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/gantt-chart)
 * [Current Block Diagram](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Current-Block-Diagram)
 * [Previous Block Diagrams](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Previous-Block-Diagrams)
 
