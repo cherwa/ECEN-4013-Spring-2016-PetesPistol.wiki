@@ -1,7 +1,7 @@
 
 ![PBSLogo](http://i.imgur.com/ffiNZMG.png)
 
-like to welcome 
+like to welcome you to.
 
 <Make this Bigger>
 ##Pete’s Pistol Project##
