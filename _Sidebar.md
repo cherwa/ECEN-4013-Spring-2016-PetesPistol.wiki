@@ -41,6 +41,8 @@
 * [Power Switch]()
 * [Charging Board]()
 * [Bullet Management]()
+* [Internal Gun Modifications]()
+* [Component Box]()
 
 ##Integration
 
