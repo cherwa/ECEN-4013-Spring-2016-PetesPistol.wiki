@@ -48,7 +48,6 @@
 * [Speaker](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Speaker)
 * [Battery](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Battery)
 * [Voltage Regulator](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Voltage-Regulator)
-* [Power Switch]()
 * [Charging Board](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Charging-Board)
 * [Bullet Management](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bullet Management)
 
