@@ -1,5 +1,6 @@
 #Project Set Up
 
+
 ##**[Home Page](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki)**
 
 ##[The Story]()
@@ -28,7 +29,7 @@
 * [Speaker](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Speaker)
 * [Battery](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Battery)
 * [Voltage Regulator](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Voltage-Regulator)
-[//]: <sdf> <* [Power Switch](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Power-Switch)>
+[//]: # (*[Power Switch](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Power-Switch))
 * [Charging Board](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Charging-Board)
 * [Bullet Management](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Bullet-Management)
 
