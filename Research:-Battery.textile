@@ -19,6 +19,7 @@ Parts
  Option 3- Lithium Ion Battery Pack - 6600mAh
  
 
+
 Selection
 While all three could potentially power the device, I will recommend the 6000mAh battery. While it does greatly cover the estimation of the mAh use, this would cover for any other components, and will ensure the gun last for at least two hours.
 
