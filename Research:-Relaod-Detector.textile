@@ -11,3 +11,7 @@ Parts
 
 Selection
 	After some thought and going over the two options, I have decided to got with option 3.  These switches are smaller than option 2 which is the same type of switch, they are cheaper than the other two options and they won’t break when I try to activate then when sliding the bullet chamber back into place.
+
+Software
+	The software portion of this is fairly simple, all it is calling the switch and seeing if it is a ‘1’ for the bullet chamber is closed and a ‘0’ whenever the bullet chamber is open.  Also need to call if when the bullet chamber is open, bullet firing is disabled.
+
