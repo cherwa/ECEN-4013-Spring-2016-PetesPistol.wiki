@@ -6,7 +6,10 @@ like to welcome
 <Make this Bigger>
 ##Pete’s Pistol Project##
 
-This wiki holds the records of the PBS Gun Team as they design a IR Pistol meant to work within the MAGE 2.0 server.
+Who needs a Semi-Automatic, when you could use Pete's Pistol. 
+Pete's Pistol is an electronic IR Pistol meant to work within the MAGE 2.0 server. It is able to shoot 15 different spell types that vary in damage an type. With several features such as a screen to display the player's status, safety firing and sound for the gun's mechanisms, Pete's Pistol is a IR weapons every warrior should have.
+
+ This wiki holds the records of the PBS Gun Team as they design the device.
 
 
 
