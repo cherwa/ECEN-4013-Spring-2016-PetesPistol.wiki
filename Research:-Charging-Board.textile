@@ -1,0 +1,20 @@
+Hardware
+Requirements
+
+    As the Pistol Project will have a recharging battery to power the device. In order for this to be used in the system, it will need a recharging board built in to be used.
+	It will also need to have the following features.
+•	Compatible port to the battery
+•	Practical recharging female port
+•	Charging rates safe for the battery
+•	Outputs one compatible voltage value, such as 3.3 and 5V
+Parts
+Option 1- SparkFun Power Cell - LiPo Charger/Booster
+ 
+Option 2- SparkFun LiPo Charger Basic - Micro-USB
+ 
+
+Option 3- PowerBoost 500 Charger - Rechargeable 5V Lipo USB Boost @ 500mA+
+
+ Selection
+    While all three have their benefits, the Sparkfun Power Cell is the best option. As it not only comes with over temperature protection, it also comes with a 5 Volt Voltage Regulator built onto to it for parts to use.
+
