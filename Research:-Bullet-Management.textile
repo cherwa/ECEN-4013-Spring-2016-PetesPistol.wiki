@@ -1,0 +1,9 @@
+Software
+	For the Pistol Project, the gun will have a bullet management system in order to meet the following requirements.
+
+•	Reload the bullets on the command of the reload signal.
+•	Assign one of 15 random spell types to each of the 6 new bullets.
+•	Cycle through each of the bullets to display information on trigger signal.
+•	Load and Discharge bullet on the signals from the cocking and trigger signals.
+•	Have the bullet slot hold a null value when no bullet is available to load.
+•	Assign spell types at different rates due to value or strength.
