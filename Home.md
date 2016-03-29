@@ -11,6 +11,7 @@ Pete’s Pistol Project :
 Specifications:
 
 1. Wireless Communication
+
    a. Must be a MAGE 2.0-compliant device.
 
 
