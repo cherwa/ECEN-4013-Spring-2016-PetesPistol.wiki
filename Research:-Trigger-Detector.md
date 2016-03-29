@@ -1,6 +1,7 @@
 Hardware
 
 Requirements
+
 	Requirement 1: Receive a signal from the cocking detector telling the system that it is ready to fire.
 	Requirement 2: After the trigger has been pulled it sends a signal to the cocking detector in order to reset the cocking detector while also resetting the trigger detector.
 
