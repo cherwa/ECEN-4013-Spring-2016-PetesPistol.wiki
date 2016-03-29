@@ -1,0 +1,12 @@
+Hardware
+
+Requirements
+	Requirement 1: Audio Amplifier needs to take the information from the audio controller and amplify it through the speaker.
+
+Parts
+	Option 1: 595-TPA3118D2QDAPRQ1
+	Option 2: 870-I31AP4991AGRLS2T
+	Option 3: 595-TPA3144D2PWPR
+
+Selection
+	After much consideration and comparing between the amplifier choices, I believe that the third option to be the best pick.  It has a good impedance, cheap, and has a relatively small package, and it has low wattage.  The voltage and the current might be a bit of a turn off but I think that this is the best option in terms of getting the job done.
