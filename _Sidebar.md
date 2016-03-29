@@ -1,11 +1,11 @@
-##**[Home Page](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki)**
 #Project Set Up
 
-##The Story
-Background
+##**[Home Page](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki)**
 
-## Product Info
-* [Project Specifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Project-Specifications)
+##[The Story]()
+
+
+##[Project Specifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Project-Specifications)
 
 ##Documentation
 * [Gantt Chart]()
