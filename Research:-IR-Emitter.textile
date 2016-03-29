@@ -1,3 +1,8 @@
+IR Hardware objectives
+●	Narrow Transmission Angle
+●	940nm Wavelength
+
+
 IR (LED Emitter): 
 Choice 1:
 Part #: SFH4045N        
