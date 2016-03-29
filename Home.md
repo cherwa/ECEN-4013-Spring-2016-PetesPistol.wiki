@@ -12,6 +12,8 @@ Specifications:
 
 1. Wireless Communication
    a. Must be a MAGE 2.0-compliant device.
+
+
    b. Must fire IR damage packets using MIRP 2.0, MAGE’s IR communication protocol for IR transmission.
 *    c. Must send updates to the PIU indicating that the pistol has been fired.
 *    d. Must receive player status updates (e.g. stunned, dead, etc.) through PIU via bluetooth.
