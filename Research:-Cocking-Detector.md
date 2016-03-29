@@ -1,7 +1,6 @@
 Hardware
 
 Requirements
-
 	Requirement 1: Be able to turn on a switch to tell the system that the cock has been pulled back and is ready to shoot.
 	Requirement 2: Keep the ‘Cocking pulled back’ signal on the entire time till the trigger is pulled.
 
