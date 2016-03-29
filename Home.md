@@ -6,16 +6,16 @@ like to welcome
 Pete’s Pistol Project :
 
 
-image::http://i.imgur.com/WQDCx8O.png[BD10]
+![BD10](http://i.imgur.com/WQDCx8O.png[BD10])
 
 Specifications:
 
 1. Wireless Communication
-   a. Must be a MAGE 2.0-compliant device.
-   b. Must fire IR damage packets using MIRP 2.0, MAGE’s IR communication protocol for IR transmission.
-   c. Must send updates to the PIU indicating that the pistol has been fired.
-   d. Must receive player status updates (e.g. stunned, dead, etc.) through PIU via bluetooth.
-   e. Must receive bluetooth connection updates (e.g. “PIU Connected” and “PIU Disconnected”).
+   * a. Must be a MAGE 2.0-compliant device.
+*    b. Must fire IR damage packets using MIRP 2.0, MAGE’s IR communication protocol for IR transmission.
+*    c. Must send updates to the PIU indicating that the pistol has been fired.
+*    d. Must receive player status updates (e.g. stunned, dead, etc.) through PIU via bluetooth.
+*    e. Must receive bluetooth connection updates (e.g. “PIU Connected” and “PIU Disconnected”).
 2. Packaging
    a.   May use a pre-build toy gun as the base for this project.
    b.	Encouraged to fit all components within the body of the pre-build toy gun.
