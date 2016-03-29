@@ -14,3 +14,4 @@ For prototyping the main control loop of Pete’s Pistol, the control flow was s
 ![Circuit](http://i.imgur.com/o8Fxlrz.png)
 
 ## Demostration
+![demo](http://i.imgur.com/zBrLR8u.jpg)
