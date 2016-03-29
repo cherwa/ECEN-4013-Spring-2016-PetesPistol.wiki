@@ -6,3 +6,7 @@ For the Pete’s Pistol Project, the SparkFun LiPo Charger Basic - Micro-USB has
 
 ##Input/Output
 ![](http://i.imgur.com/5QY7pse.png)
+
+## Images
+![](https://cdn.sparkfun.com//assets/parts/4/5/6/1/10217-02a.jpg)
+![](https://cdn.sparkfun.com//assets/parts/4/5/6/1/10217-03a.jpg)
