@@ -1,8 +1,8 @@
 Bluetooth Hardware
 * 	Models
-* *	HC-05
-* **	SPP capable
-* **	EDR up to 3Mbps Modulation
+**	HC-05
+***	SPP capable
+***	EDR up to 3Mbps Modulation
 * ■	2.4GHz radio transmitter
 * ●	Typical -80dB Sensitivity
 * ●	Up to +4dBm transmission power
