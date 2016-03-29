@@ -1,11 +1,12 @@
 IR (LED Emitter): 
 Choice 1:
-Part #: SFH4045N        Figure 3.1
+Part #: SFH4045N        
 Manufacturer: OSRAM Opto Semiconductors
 View angle: 18deg
 Cost: $0.65 at mouser
+
 Choice 2:
-Part #: VSMY12940        Figure 3.2
+Part #: VSMY12940       
 Manufacturer: Vishay Semiconductors
 View angle: 40deg
 Cost: $0.91 at mouser
