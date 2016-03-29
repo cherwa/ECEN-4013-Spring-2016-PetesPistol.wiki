@@ -1,0 +1,17 @@
+Hardware
+Requirements
+
+    For the Pistol Project, a power supply is required for the device and needs to be able to meet certain requirements
+
+	Be able to deliver at minimum 1000mAh for the devices attached
+	Be able to fit inside of the packaging 
+
+Current Calculations
+Here is the formula used to calculate the proper Amp hours needed for the components involved. 
+
+C_T=((Current for device*2hrs))/(.8 Battery Cycles)
+
+	Here are the results of the calculations.
+mA	Bluetooth	IR	Screen-Logic	Screen-Driver	Muzzle Flash	Total
+Avg Current	50	70	2	2	18.5	
+Amp Hours	125	175	5	5	46.25	356.25
