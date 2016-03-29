@@ -43,7 +43,7 @@
 * [Amplifier](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Amplifier)
 * [Speaker](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Speaker)
 * [Screen]()
-* [Muzzle Flash]()
+* [Muzzle Flash](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Muzzle-Flash)
 * [Battery](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Battery)
 * [Voltage Regulator](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Voltage-Regulator)
 * [Power Switch]()
