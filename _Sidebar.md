@@ -35,22 +35,23 @@
 ##Individual Prototyping
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Microcontroller)
 * [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bluetooth)
+* [Component Box]()
 * [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-IR-Communication)
+* [Screen]()
+* [Muzzle Flash](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Muzzle-Flash)
+* [Internal Gun Modifications]()
 * [Trigger Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Trigger-Detector)
 * [Reload Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Reload-Detector)
 * [Cocking Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Cocking-Detector)
 * [Audio Controller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Audio-Controlller)
 * [Amplifier](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Amplifier)
 * [Speaker](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Speaker)
-* [Screen]()
-* [Muzzle Flash](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Muzzle-Flash)
 * [Battery](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Battery)
 * [Voltage Regulator](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Voltage-Regulator)
 * [Power Switch]()
 * [Charging Board](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Charging-Board)
 * [Bullet Management](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bullet Management)
-* [Internal Gun Modifications]()
-* [Component Box]()
+
 
 ##Integration
 
