@@ -14,6 +14,7 @@ Background
 
 ##Research
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Microcontroller)
+* [Modeling Software](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Modeling-Software)
 * [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-Bluetooth)
 * [IR MOSFET](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Mosfet)
 * [IR Emitter](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Research:-IR-Emitter)
