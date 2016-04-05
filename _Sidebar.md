@@ -35,11 +35,11 @@
 ##Individual Prototyping
 * [Microcontroller](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Microcontroller)
 * [Bluetooth](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bluetooth)
-* [Component Box]()
+* [Component Box](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Component-Box)
 * [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-IR-Communication)
-* [Screen]()
+* [Screen](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Screen)
 * [Muzzle Flash](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Muzzle-Flash)
-* [Internal Gun Modifications]()
+* [Internal Gun Modifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Gun-Modifications)
 * [Trigger Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Trigger-Detector)
 * [Reload Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Reload-Detector)
 * [Cocking Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Cocking-Detector)
@@ -52,6 +52,6 @@
 * [Bullet Management](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bullet Management)
 
 
-##Integration
+##[Integration](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Integration)
 
 ##Packaging
