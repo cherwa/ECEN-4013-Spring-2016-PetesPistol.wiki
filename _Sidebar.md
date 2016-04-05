@@ -39,7 +39,6 @@
 * [IR Communication](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-IR-Communication)
 * [Screen](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Screen)
 * [Muzzle Flash](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Muzzle-Flash)
-* [Internal Gun Modifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Gun-Modifications)
 * [Trigger Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Trigger-Detector)
 * [Reload Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Reload-Detector)
 * [Cocking Detector](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Cocking-Detector)
