@@ -10,5 +10,11 @@ Nothing to see here. Move along.
 Prototyping- Bluetooth, IR, RGB Ring, Screen, Battery Meter, Audio, 
 
 
+4/12
+Add People Page
+Contract?
+Final through all the pages 4/16
+
+
 
 -->
