@@ -52,6 +52,6 @@
 * [Bullet Management](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Bullet Management)
 
 
-##[Integration](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Prototyping:-Integration)
+##[Integration](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Integration)
 
 ##Packaging
