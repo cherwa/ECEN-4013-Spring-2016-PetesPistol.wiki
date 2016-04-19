@@ -1,7 +1,7 @@
 Requirements
-A. point A
-B. Point B
-C. Point C
+1. A. point A
+2. B. Point B
+3. C. Point C
 
 Options
 A. point A
