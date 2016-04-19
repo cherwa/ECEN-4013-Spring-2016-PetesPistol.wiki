@@ -10,7 +10,7 @@ B. Point B
 C. Point C
 
 |_. First Header |_. Second Header |
-|Content Cell |Content Cell |
+|!http://i.imgur.com/wDLCCcU.jpg(Test Image)! |Content Cell |
 |Content Cell |Content Cell |
 
 Selection
