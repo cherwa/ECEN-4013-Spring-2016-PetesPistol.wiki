@@ -5,6 +5,7 @@
 
 ##[The Story]()
 
+##[The Video](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Video)
 
 ##[Project Specifications](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Project-Specifications)
 
