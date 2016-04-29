@@ -27,7 +27,8 @@ I. Requirements:
       3. Option 3
          ■ 2 x Serial
          ■ 1 x Parallel
-
+image::http://i.imgur.com/FcuXZ9t.jpg [Atmel Chip]
+| image::http://i.imgur.com/ffiNZMG.png [Microchip]
 II. Goals:
 
       1.  1 Inexpensive
