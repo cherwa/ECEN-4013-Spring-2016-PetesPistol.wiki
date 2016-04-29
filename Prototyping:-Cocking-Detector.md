@@ -12,6 +12,7 @@ The objective of this prototyping is to program and design a system that will se
 
 
 ## Results:
-	The push button was integrated into the circuit with the microcontroller and the system works every time I press the button.
+The push button was integrated into the circuit with the microcontroller and the system works every time I press the button.
+
 ## Conclusion:
-	After this round of prototyping I can safely say that the program for the cocking detector will work.
+After this round of prototyping I can safely say that the program for the cocking detector will work.
