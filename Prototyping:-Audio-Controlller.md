@@ -3,14 +3,16 @@
 The purpose of this prototyping section is to see if the audio controller can programed via the microcontroller, by using the WTV020SD Audio Card.
 
 ## Block Diagram:
-
+![](http://i.imgur.com/GinyT9u.png)
 
 ## Flowchart:
-
+![](http://i.imgur.com/P1CCIwr.png)
 
 ## Inputs:
+![](http://i.imgur.com/TQ5p9Mj.png)
 
 ## Outputs:
+![](http://i.imgur.com/JkD3SS8.png)
 
 ## Results:
 
