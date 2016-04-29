@@ -30,13 +30,13 @@ I. Requirements:
 
 II. Goals:
 
-   ○ Inexpensive
-   ○ Low power consumption
-   ○ Program memory is sufficiently large
-   ○ Redundant I/O ports
-   ○ Small physical dimensions
-   ○ Programmable with C language
-   ○ Creates as little heat as possible
+      1.  1 Inexpensive
+      2. Low power consumption
+      3. Program memory is sufficiently large
+      4. Redundant I/O ports
+      5. Small physical dimensions
+      6. Programmable with C language
+      7. Creates as little heat as possible
 
 III. Options:
 (Available in the next update)
@@ -135,4 +135,3 @@ Available: http://electricstuff.co.uk/. [Accessed: 23- Feb- 2016].
 Available: http://belogic.com/uzebox/index.asp. [Accessed: 23- Feb- 2016].
 6.	Akizukidenshi.com, "Akizukidenshi Catalog", 2016. [Online].
 Available: http://akizukidenshi.com/catalog/default.aspx. [Accessed: 23- Feb- 2016].
-
