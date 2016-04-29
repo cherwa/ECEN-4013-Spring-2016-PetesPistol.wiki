@@ -18,5 +18,7 @@ The Microcontroller calls different methods according to what information needs 
 ![](http://i.imgur.com/7h8dIOZ.jpg)
 ![](http://i.imgur.com/bwDvZEX.jpg)
 
+In the images above show the screen receiving and displaying commands from the ATMEGA 1284 to show a verison of the user display for the gun. 
+
 ## Conclusion:
 The programming works and the screen displays PIU connection status, battery power, clip indicator with selector, bullet type and also the bullet statistics. 
