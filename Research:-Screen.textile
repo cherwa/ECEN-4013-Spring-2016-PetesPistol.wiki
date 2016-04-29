@@ -16,6 +16,7 @@ Module Size - W x H x T: 75 mm x 52.7 mm x8.9mm
 Viewing Area - W x H: 60 mm x 32.6 mm
 From Crystalfontz: $20.42
 Interface: 4bit parallel, 8bit parallel, SPI
+
 Choice 2:
 Part #:NHD-2.7-12864UCY3       Figure 1.2
 Manufacturer: Newhaven Display
