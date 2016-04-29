@@ -2,7 +2,7 @@
 The purpose of this prototyping section is to build and test the amplifier for the audio portion of the project.  The amplifier that will be used is IS31AP4991A Audio Amplifier.
 
 ## Block Diagram
-![](http://i.imgur.com/GinyT9u.png)
+![](http://i.imgur.com/HpU7mBE.png)
 
 ## Inputs and Outputs
 
