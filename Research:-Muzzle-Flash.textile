@@ -5,6 +5,7 @@ Manufacturer: Adafruit
 Dimensions: 37mm / 1.5" outer diameter. 23mm / 1" inner diameter. 7mm / 0.3" thick.
 Weight: 3.3g
 Cost: $7.50 from Adafruit
+
 Choice 2:
 Part id: 1655         Figure 4.2
 Manufacturer: Adafruit
