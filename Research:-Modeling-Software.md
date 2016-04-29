@@ -31,5 +31,7 @@ V. 	Automatic wire routing, integrated BOM (Bill of Materials)
 VI.	Plastic modeling and analysis software with large library of plastics
 
 VII.	Intersect feature useful for adding and removing parts based on their complementary contour
+
 VIII.	Customizable pattern features for changing repetition
+
 IX. 	Sub-modeling for simulation
