@@ -1,14 +1,14 @@
 
-○	Autodesk Inventor 2016
-■	Main Functionality
-●	Part/Assembly Modeling
-●	Simulation & Stress Analysis
-●	Animations & Rendering
-■	Can import AC designs to build 3D models
-■	iLogic technology works with pre established design principle to simplify modeling for the user
-■	General CAD product compatibility that makes file sharing simple
-■	Plastic modeling software to simulate actual product creation
-○	Solidworks Professional
+## Autodesk Inventor 2016
+I.	Main Functionality
+	1. Part/Assembly Modeling
+	2. Simulation & Stress Analysis
+	3. Animations & Rendering
+II. Can import AC designs to build 3D models
+III.	iLogic technology works with pre established design principle to simplify modeling for the user
+IV.	General CAD product compatibility that makes file sharing simple
+V.	Plastic modeling software to simulate actual product creation
+## 	Solidworks Professional
 ■	Main Functionality
 ●	Part/Assembly Modeling
 ●	Simulation & Analysis
