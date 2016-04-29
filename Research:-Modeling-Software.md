@@ -1,9 +1,9 @@
 
 ## Autodesk Inventor 2016
 I.	Main Functionality
-	1. Part/Assembly Modeling
-	2. Simulation & Stress Analysis
-	3. Animations & Rendering
+	1. 1. Part/Assembly Modeling
+1. 	2. Simulation & Stress Analysis
+1. 	3. Animations & Rendering
 II. Can import AC designs to build 3D models
 III.	iLogic technology works with pre established design principle to simplify modeling for the user
 IV.	General CAD product compatibility that makes file sharing simple
