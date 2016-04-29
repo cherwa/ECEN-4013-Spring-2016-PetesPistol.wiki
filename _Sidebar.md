@@ -53,4 +53,4 @@
 
 ##[Integration](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Integration)
 
-##Packaging
+##[Final Product](https://github.com/cherwa/ECEN-4013-Spring-2016-PetesPistol/wiki/Final Product)
