@@ -27,11 +27,10 @@ I. Requirements:
       3. Option 3
          ■ 2 x Serial
          ■ 1 x Parallel
-image::http://i.imgur.com/FcuXZ9t.jpg [Atmel Chip]
-| image::http://i.imgur.com/ffiNZMG.png [Microchip]
+
 II. Goals:
 
-      1.  1 Inexpensive
+      1. Inexpensive
       2. Low power consumption
       3. Program memory is sufficiently large
       4. Redundant I/O ports
@@ -40,7 +39,7 @@ II. Goals:
       7. Creates as little heat as possible
 
 III. Options:
-(Available in the next update)
+
 {| class="wikitable"
 |+
 |-
@@ -51,10 +50,6 @@ III. Options:
 |Model
 |ATmega1284
 |PIC24FJ64GB002
-|-
-|Images
-| image::http://i.imgur.com/FcuXZ9t.jpg [Atmel Chip]
-| image::http://i.imgur.com/ffiNZMG.png [Microchip]
 |-
 |Architecture
 |8-Bit
