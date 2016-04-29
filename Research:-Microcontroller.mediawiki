@@ -1,5 +1,6 @@
 
 Microcontroller:
+Engineer: Evan Peterson 
 
 I. Requirements:
 
