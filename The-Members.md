@@ -1,4 +1,4 @@
-### Meet the Team
+# Meet the Team
 ![](http://i.imgur.com/XUULN1W.jpg)
 
 ### Evan Peterson
